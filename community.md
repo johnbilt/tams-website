@@ -5,6 +5,7 @@ title: Community
 kicker: Community
 subtitle: Getting involved with TAMS.
 hero_image: /images/community_background.png
+sitemap: false
 ---
 
 ## TAMS Community
