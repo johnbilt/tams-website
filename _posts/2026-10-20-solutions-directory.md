@@ -2,7 +2,7 @@
 layout: post
 title: Introducing the TAMS Solutions directory
 subtitle: A place to find tools that work with TAMS
-date: 2026-10-20
+date: 2026-12-07
 image: /images/blog_images/2026-solutions-directory-header.png
 hero_image: /images/blog_images/2026-solutions-directory-header.png
 hero_height: is-small
